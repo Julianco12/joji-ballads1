@@ -7,7 +7,7 @@ const playButton  = document.getElementById("playButton");
 const musicButton = document.getElementById("musicButton");
 const lofiAudio   = document.getElementById("lofiAudio");
 
-lofiAudio.volume = 0.25;
+lofiAudio.volume = 0.10;
 
 
 // =========================
