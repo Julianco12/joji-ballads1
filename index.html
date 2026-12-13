@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050505">
+
+    <title>BALLADS 1</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Pantalla de bienvenida: el toque aquí desbloquea el audio en iPhone -->
+    <div class="welcome" id="welcome" role="button" tabindex="0" aria-label="Entrar">
+
+        <h1 class="welcome-title">BALLADS 1</h1>
+
+        <p class="welcome-tap">tap to enter</p>
+
+    </div>
+
+
+    <!-- Partículas (fondo) -->
+    <div class="particles">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+
+    <!-- Disco (fuera de .container para que no choquen las animaciones) -->
+    <div class="disc" id="disc">
+
+        <div class="disc-center">
+            BALLADS 1
+        </div>
+
+    </div>
+
+
+    <!-- Contenido principal -->
+    <main class="container">
+
+        <img
+            src="assets/ballads1.jpg"
+            alt="BALLADS 1"
+            class="cover"
+        >
+
+        <h1>BALLADS 1</h1>
+
+        <p class="artist">
+            Joji
+        </p>
+
+        <button id="playButton">
+            ▶ RUN
+        </button>
+
+
+        <!-- Información de Joji -->
+        <section class="about">
+
+            <h2>JOJI</h2>
+
+            <p>
+                BALLADS 1 es el álbum debut de estudio de Joji,
+                lanzado en 2018.
+            </p>
+
+            <p>
+                Una colección de canciones con una atmósfera
+                melancólica, íntima y característica de Joji.
+            </p>
+
+        </section>
+
+
+        <!-- Galería (ahora es una sección propia, ya no está dentro de .about) -->
+        <section class="gallery">
+
+            <h2>GALLERY</h2>
+
+            <div class="gallery-grid">
+
+                <img src="assets/joji/foto1.jpeg" alt="Joji">
+                <img src="assets/joji/joji2.jpg" alt="Joji">
+                <img src="assets/joji/joji3.jpg" alt="Joji">
+                <img src="assets/joji/foto2.jpeg" alt="Joji">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Música ambiental -->
+    <audio id="lofiAudio" loop preload="auto" playsinline>
+        <source src="assets/audio/lofi.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton">♪ MUSIC</button>
+
+
+    <!-- El script va al final del body, cuando ya existen todos los elementos -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
